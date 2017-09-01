@@ -6,13 +6,13 @@
 
 ## 공격
 * Universal adversarial perturbation 
-    *[Image classifier를 붕괴시키는 한 장의 noise filter를 만드는 방식](http://openaccess.thecvf.com/content_cvpr_2017/papers/Moosavi-Dezfooli_Universal_Adversarial_Perturbations_CVPR_2017_paper.pdf)
+    * [Image classifier를 붕괴시키는 한 장의 noise filter를 만드는 방식](http://openaccess.thecvf.com/content_cvpr_2017/papers/Moosavi-Dezfooli_Universal_Adversarial_Perturbations_CVPR_2017_paper.pdf)
 * Code of Universal adversarial perturbation 
-    *[python & tensorflow based](https://github.com/LTS4/universal)
+    * [python & tensorflow based](https://github.com/LTS4/universal)
 ## 방어
 
 ## 참고자료
 * Cleverhans
-    *[기본적인 공격, 방어 library](https://github.com/tensorflow/cleverhans/tree/master/cleverhans)
+    * [기본적인 공격, 방어 library](https://github.com/tensorflow/cleverhans/tree/master/cleverhans)
 * Open AI blog
-    *[공격, 방어에 대한 introduction](https://blog.openai.com/adversarial-example-research/)
+    * [공격, 방어에 대한 introduction](https://blog.openai.com/adversarial-example-research/)
