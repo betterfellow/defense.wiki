@@ -10,6 +10,8 @@
     * [Image classifier를 붕괴시키는 한 장의 noise filter를 만드는 방식](http://openaccess.thecvf.com/content_cvpr_2017/papers/Moosavi-Dezfooli_Universal_Adversarial_Perturbations_CVPR_2017_paper.pdf)
 * Code of Universal adversarial perturbation 
     * [python & tensorflow based](https://github.com/LTS4/universal)
+* Black box attack
+    * [구현 코드는 cleverhans에 구현되어 있다.](https://arxiv.org/abs/1602.02697)
 ## 방어
 
 ## 참고자료
