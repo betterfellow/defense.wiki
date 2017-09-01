@@ -2,7 +2,7 @@
 
 ## VAE
 * Adversarial Autoencoder 
- * [GAN과 같은 방식의 AUtoencoder. dAE와 VAE와의 차이점을 잘 기술. 구현 또한 pytorch기반](https://blog.paperspace.com/adversarial-autoencoders-with-pytorch/)
+    * [GAN과 같은 방식의 AUtoencoder. dAE와 VAE와의 차이점을 잘 기술. 구현 또한 pytorch기반](https://blog.paperspace.com/adversarial-autoencoders-with-pytorch/)
 
 ## 공격
 * Universal adversarial perturbation : [Image classifier를 붕괴시키는 한 장의 noise filter를 만드는 방식](http://openaccess.thecvf.com/content_cvpr_2017/papers/Moosavi-Dezfooli_Universal_Adversarial_Perturbations_CVPR_2017_paper.pdf)
