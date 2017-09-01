@@ -1,4 +1,8 @@
-# 공격, 방어 방식 및 논문 정리.
+# VAE, 공격, 방어 방식 및 논문 정리.
+
+## VAE
+* Adversarial Autoencoder 
+** yo
 
 ## 공격
 * Universal adversarial perturbation : [Image classifier를 붕괴시키는 한 장의 noise filter를 만드는 방식](http://openaccess.thecvf.com/content_cvpr_2017/papers/Moosavi-Dezfooli_Universal_Adversarial_Perturbations_CVPR_2017_paper.pdf)
