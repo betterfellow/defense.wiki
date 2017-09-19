@@ -2,6 +2,7 @@ Dynamic range라는 것이 있다. Dynamic range는 가장 밝은 밝기와 가�
 
  많은 경우에 the precision of an individual input feature은 제한되어있기 때문에 input x와 input ~x = x + ŋ이 주어졌을 때, ŋ이 the precision of the features(e)보다 작다면 classifier가 x와 ~x을 같다고 분류할 것이다. 
  weight vector w와 adversarial example ~x의 관계를 다음과 같다.
+
  w^T~x = w^Tx + w^Tŋ. 
 
  adverarial perturbation은 the activation이 w^Tŋ에 의해 일어나게 한다. 이 때 ŋ = sign(w)를 함으로써 the max norm constraint에 따라 최대화 할 수 있다. 만약 w가 n 차원이고 평균이 m이라면 the activation은 emn에 의해 증가할 것이다. n에 의한 perturbation은 n과 함께 선형적으로 증가한다. 
