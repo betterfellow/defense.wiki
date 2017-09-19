@@ -15,3 +15,8 @@ Dynamic range라는 것이 있다. Dynamic range는 가장 밝은 밝기와 가�
 
 ~J(θ,x,y) = αJ(θ,x,y) + (1 - α)J(θ, x + esign(∇xJ(θ,x,y)))
  실험에서 α을 0.5로 사용해서 adversarial trainning을 시킬 경우 adversarial example에 대해 robust해졌다. 
+
+
+
+
+https://arxiv.org/pdf/1412.6572.pdf
