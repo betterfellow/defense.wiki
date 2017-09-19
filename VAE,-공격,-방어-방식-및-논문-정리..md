@@ -17,5 +17,6 @@
 ## 참고자료
 * Cleverhans
     * [기본적인 공격, 방어 library](https://github.com/tensorflow/cleverhans/tree/master/cleverhans)
+    * 논문 EXPLAINING AND HARNESSING ADVERSARIAL EXAMPLES https://arxiv.org/pdf/1412.6572.pdf
 * Open AI blog
     * [공격, 방어에 대한 introduction](https://blog.openai.com/adversarial-example-research/)
